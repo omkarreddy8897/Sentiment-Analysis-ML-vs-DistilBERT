@@ -1,0 +1,36 @@
+{
+    "dataset": "IMDb Movie Reviews",
+    "training_samples": 25000,
+    "testing_samples": 25000,
+    "models": {
+        "TF-IDF + Logistic Regression": {
+            "accuracy": 90.012,
+            "training_time_seconds": 22.95,
+            "confusion_matrix": [
+                [
+                    11202,
+                    1298
+                ],
+                [
+                    1199,
+                    11301
+                ]
+            ]
+        },
+        "DistilBERT": {
+            "accuracy": 91.32,
+            "training_time_seconds": 527.33,
+            "incorrect_predictions": 2170,
+            "confusion_matrix": [
+                [
+                    11305,
+                    1195
+                ],
+                [
+                    975,
+                    11525
+                ]
+            ]
+        }
+    }
+}
