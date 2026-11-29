@@ -52,15 +52,13 @@ DistilBERT achieved an accuracy improvement of approximately **1.31 percentage p
 
 ### Accuracy Comparison
 
-![Accuracy Comparison](images/accuracy_comparison.png)
+![Accuracy Comparison](accuracy_comparison.png)
 
 ### Training Time Comparison
-
-![Training Time Comparison](images/training_time_comparison.png)
+![Training Time Comparison](training_time_comparison.png)
 
 ### Confusion Matrix Comparison
-
-![Confusion Matrix](images/confusion_matrix.png)
+![Confusion Matrix](confusion_matrix.png)
 
 ## Key Findings
 
